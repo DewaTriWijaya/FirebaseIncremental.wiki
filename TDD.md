@@ -60,4 +60,55 @@ Menambahkan Script untuk bisa men-tap area yang sudah ditentukan untuk menambahk
 #### 3.2.3Selected Implementation
 Dengan menambahkan tap kita harus menambahkan sebuah gold dan text bahwanya gold bertambah seberapa.
 
-### 3.3	Upgrade Level 
+### 3.3Upgrade Level 
+Pada Game ini, kita menambahkan upgrade level supaya lebih ada challenge untuk bermain.Ugrade level ini berfungsi untuk menambahkan kecepatan untuk mendapatkan resource gold.
+#### 3.3.1Implementasi 1
+Menambahkan beberapa sebuah button untuk Upgrade level yang berbeda dari harga gold dan mempengaruhi kecepatan resource gold. 
+#### 3.3.2Solution 2
+Menambahkan sebuah script untuk meng-update kecepatan resource gold dan kapan level terbuka untuk bisa upgrade.
+#### 3.3.3Selected Implementation
+bahwanya apabila gold semakin banyak maka kita akan membeli sebuah level yang keluar supaya untuk mempercepat resource gold.
+
+### 3.4Unlock Resource
+Pada game ini, kita menambahkan sebuah unlock resource level, setiap level akan terbuka apabila sebuah gold memenuhi dengan apa yang akan dibeli.
+#### 3.4.1Implementasi 1
+Menambahkan warna apabila sebuah level terbuka dan sesuai dengan gold, untuk membeli level selanjutnya.
+#### 3.4.2Solution 2
+Menambahkan sebuah script untuk mengatur sebuah unlock level akan terbuka dan sesuai dengan gold untuk dibeli.
+#### 3.4.3Selected Implementation
+bahwanya apabila gold semakin banyak maka akan membuka sebuah level terus menerus sesuai dengan jumlah gold yang dimiliki user.
+
+### 3.5Achievement
+Menambahkan sebuah pencapaian Ketika mencapai sebuah level tertentu.
+#### 3.5.1Implementasi 1
+Menambahkan warna apabila sebuah level terbuka dan sesuai dengan gold, untuk membeli level selanjutnya.
+#### 3.5.2Solution 2
+Menambahkan sebuah script untuk mengatur sebuah unlock level akan terbuka dan sesuai dengan gold untuk dibeli.
+#### 3.5.3Selected Implementation
+bahwanya apabila gold semakin banyak maka akan membuka sebuah level terus menerus sesuai dengan jumlah gold yang dimiliki user, user pun akan membelinya dan akan muncul achievement Ketika sebuah level terakhir terbuka.
+
+## 4.Technical Design
+### 4.1Class Diagram
+Diagram class yang digunakan dalam game adalah sebagai berikut.  
+![Image](https://github.com/DewaTriWijaya/ImageAsset/blob/main/image/Screenshot%20(391).png)  
+### 4.2Activity Diagram
+Diagram aktivitas untuk menggambarkan alur permainan dalam IncrementalGame adalah sebagai berikut  
+![Image](https://github.com/DewaTriWijaya/ImageAsset/blob/main/image/Screenshot%20(392).png)
+
+## 5.Administrative Data
+### 5.1Database
+DataBase = tools FireBase
+
+## 6.Reusable Codes
+### 6.1TapArea Module
+#### 6.1.1Description
+Modul ini digunakan untuk mengimplementasikan konsep Tap area. Misalkan Tap area untuk game minesweeper yang men tap area lahan yang tidak ada ranjau.Modul ini digunakan untuk apabila ada fitur sebuah game yang menggunakan tap sebuah area. 
+  
+Modul ini terdiri dari sebuah class bernama TapArea.cs
+
+#### 6.1.2How to Use
+Bila terdapat sebuah class yang memerlukan TapArea,tambahkanlah object yang akan
+keluar saat area di tap oleh user di script TapArea.
+
+## 7.Other Notes
+Menyelesaikan Tugas Technical Design Document DiloAcademy.
