@@ -26,5 +26,18 @@ Pada game ini akan diimplementasikan fitur-fitur berikut:
 Platform/OS: Android 4.1 API level 16, Leptop(Desktop)  
 RAM: 512MB
 
+### 2.2Tools Used
+![Image](https://github.com/DewaTriWijaya/ImageAsset/blob/main/image/Screenshot%20(394).png)
+
+### 2.3Engines & Middleware  
+Game ini akan dibuat dengan menggunakan Unity2D game engine.   
+
+### 2.4File Format
+![Image](https://github.com/DewaTriWijaya/ImageAsset/blob/main/image/Screenshot%20(396).png)  
+
+### 2.5Technical Code
+
+#### 2.5.1Technical specification
+![Image](https://github.com/DewaTriWijaya/ImageAsset/blob/main/image/Screenshot%20(395).png)
 
 
