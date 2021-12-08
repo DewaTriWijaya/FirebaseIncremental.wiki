@@ -23,8 +23,8 @@ Pada game ini akan diimplementasikan fitur-fitur berikut:
 ## 2.Technical Overview
 
 ### 2.1Target System Requirements
-> Platform/OS: Android 4.1 API level 16, Leptop(Desktop)
-> RAM: 512MB
+Platform/OS: Android 4.1 API level 16, Leptop(Desktop)  
+RAM: 512MB
 
 
 
