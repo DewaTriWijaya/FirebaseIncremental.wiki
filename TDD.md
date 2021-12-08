@@ -15,10 +15,16 @@ IncrementalGame ditargetkan untuk pemain casual, terutama penggemar game yang be
 ### 1.2	Project Scope
 Pada game ini akan diimplementasikan fitur-fitur berikut:
 * Membuat system Auto Collect Resource Pada Game
+* Membuat fungsi Tap Tap untuk collect resource
+* Mengimplementasi fitur Upgrade resource
+* Mengimplementasi fitur Unlock
+* Mengimplementasi fitur Achievement untuk pencapaian level
 
-•	Membuat fungsi Tap Tap untuk collect resource
-•	Mengimplementasi fitur Upgrade resource
-•	Mengimplementasi fitur Unlock
-•	Mengimplementasi fitur Achievement untuk pencapaian level
+## 2.Technical Overview
+
+### 2.1Target System Requirements
+> Platform/OS: Android 4.1 API level 16, Leptop(Desktop)
+> RAM: 512MB
+
 
 
