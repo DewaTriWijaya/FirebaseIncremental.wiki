@@ -40,4 +40,6 @@ Game ini akan dibuat dengan menggunakan Unity2D game engine.
 #### 2.5.1Technical specification
 ![Image](https://github.com/DewaTriWijaya/ImageAsset/blob/main/image/Screenshot%20(395).png)
 
-
+## 3.Technical Feature
+### 3.1Auto collect resource  
+Pada game,objek koin akan membuat auto collect resource tanpa di Tap, sehingga akan bertambah terus resourcenya dengan sendirinya walaupan game tidak dimainkan.
