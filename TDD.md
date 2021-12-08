@@ -41,6 +41,7 @@ Game ini akan dibuat dengan menggunakan Unity2D game engine.
 ![Image](https://github.com/DewaTriWijaya/ImageAsset/blob/main/image/Screenshot%20(395).png)
 
 ## 3.Technical Feature
+
 ### 3.1Auto collect resource  
 Pada game,objek koin akan membuat auto collect resource tanpa di Tap, sehingga akan bertambah terus resourcenya dengan sendirinya walaupan game tidak dimainkan.
 #### 3.1.1Implementation 1 
@@ -49,3 +50,14 @@ Object pada koin akan di atur oleh script yang akan auto collect resource setiap
 Object pada koin akan auto collect resource setiap detiknya tetapi akan auto collect resource gold dengan cepat apabila kita menaikan level nya.
 #### 3.1.3Selected Implementation
 Dengan rumus matematika pertambahan untuk mensimulasikan auto collect resource setiap waktunya untuk menambahkan sebuah gold.
+
+### 3.2Tap Collect Resource
+Pada Game ini, kita akan men-Tap sebuah koin atau area yang sudah di tentukan untuk menambahkan/mempercepat mendapatkan sebuah resource gold.
+#### 3.2.1Implementasi 1
+Menambahkan sebuah area kotak untuk melakukan Tap resource gold. 
+#### 3.2.2Solution 2
+Menambahkan Script untuk bisa men-tap area yang sudah ditentukan untuk menambahkan resource gold.
+#### 3.2.3Selected Implementation
+Dengan menambahkan tap kita harus menambahkan sebuah gold dan text bahwanya gold bertambah seberapa.
+
+### 3.3	Upgrade Level 
