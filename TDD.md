@@ -1,6 +1,4 @@
 Technical Design Document
    [IncrementalGame]
 
-# Content
-
-## hallo
+# Content version history
