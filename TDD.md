@@ -5,7 +5,7 @@
 
 ## Content version history
 - - -  - - -  - - - - - - - - - -
-Time    Ver
+Time |  Ver
 - - -  - - -  - - - - - - - - - -
-2
+  2  |
 - - -  - - -  - - - - - -
