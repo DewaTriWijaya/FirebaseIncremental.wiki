@@ -4,8 +4,8 @@
 ***
 
 ## Content version history
- ____
+ _ _ _
 |Time|
-|____|
+|_ _ _
 |  1 |
 |____|
