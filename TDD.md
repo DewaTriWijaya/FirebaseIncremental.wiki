@@ -10,3 +10,15 @@
 IncrementalGame merupakan sebuah game dimana player diharuskan untuk melakukan Tindakan sederhana, seperti mengklik layar berulang kali yang bertujuan untuk mengupgrade setiap resource yang ada untuk selalu memajukan progressnya.
 
 ### 1.1Purpose & Objective
+IncrementalGame ditargetkan untuk pemain casual, terutama penggemar game yang bertema mengumpulkan resource agar dapat dimainkan di sela-sela aktifitas para pemain.Target utama dalam game ini adalah untuk mengumpulkan  resource sebanyaknya untuk meng-update setiap level.pemain akan mengklik sebuah koin bertujuan mengumpulkan resource sebanyaknya untuk meng-update level sampai yang terbesar.
+
+### 1.2	Project Scope
+Pada game ini akan diimplementasikan fitur-fitur berikut:
+* Membuat system Auto Collect Resource Pada Game
+
+•	Membuat fungsi Tap Tap untuk collect resource
+•	Mengimplementasi fitur Upgrade resource
+•	Mengimplementasi fitur Unlock
+•	Mengimplementasi fitur Achievement untuk pencapaian level
+
+
